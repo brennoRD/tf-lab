@@ -3,5 +3,5 @@ terraform {
 }
 
 output "message" {
-  value = "hello"
+  value = "REVIEWED COMMIT"
 }
